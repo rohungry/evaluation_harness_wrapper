@@ -6,7 +6,7 @@ Code and artifacts for running Toyota Research Institute's Drake-based
 wall-clock per replication.
 
 This repository accompanies the paper *Closed-Loop Physics-Based Manipulation
-Evaluation at a Commodity Price: What 4.4 L4 GPU hours at \$3.50 Buys You* [`the paper link is here`](https://arxiv.org/pdf/2611.07441).
+Evaluation at a Commodity Price: What 4.4 L4 GPU hours at \$3.50 Buys You* [`(paper link)`](https://arxiv.org/pdf/2611.07441).
 
 **What this is not:** a policy-learning contribution. The trained policies here
 are deliberately small and their success rates are low. The point is the
